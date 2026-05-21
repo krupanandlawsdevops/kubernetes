@@ -1,0 +1,5 @@
+kubeadm join 172.31.39.27:6443 --token l9k4r8.o5d7klmoirax3ljv \
+        --discovery-token-ca-cert-hash sha256:35abf6cecf1fe38b5be3a7137dc9fd6aded4055d76f849365a86cde3d7b797ab
+
+kubeadm token create --print-join-command
+
